@@ -1,0 +1,18 @@
+{
+  "Could not create installments. Check the transaction and try again.": "No se pudieron crear las cuotas. Revisa la transacción y vuelve a intentarlo.",
+  "Create installments": "Crear cuotas",
+  "Day of month": "Día del mes",
+  "Enter a day from 1 to 31.": "Ingresa un día del 1 al 31.",
+  "Enter a whole number between 2 and {{maxCount}}.": "Ingresa un número entero entre 2 y {{maxCount}}.",
+  "First installment": "Primera cuota",
+  "Installments": "Cuotas",
+  "Installments created": "Cuotas creadas",
+  "Interest-free": "Sin interés",
+  "Number of installments": "Cantidad de cuotas",
+  "Pay in installments": "Pagar en cuotas",
+  "Payment schedule": "Calendario de pagos",
+  "Purchase month": "Mes de la compra",
+  "Purchase total": "Total de la compra",
+  "Shorter months use the last day of the month.": "Si el mes no tiene ese día, se usa el último día del mes.",
+  "The first installment falls on the purchase date.": "La primera cuota se registra el día de la compra."
+}

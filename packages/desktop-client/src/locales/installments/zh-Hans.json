@@ -1,0 +1,18 @@
+{
+  "Could not create installments. Check the transaction and try again.": "无法创建分期付款。请检查交易后重试。",
+  "Create installments": "创建分期付款",
+  "Day of month": "每月付款日",
+  "Enter a day from 1 to 31.": "请输入 1 到 31 之间的日期。",
+  "Enter a whole number between 2 and {{maxCount}}.": "请输入 2 到 {{maxCount}} 之间的整数。",
+  "First installment": "首期付款",
+  "Installments": "分期付款",
+  "Installments created": "已创建分期付款",
+  "Interest-free": "免息",
+  "Number of installments": "分期期数",
+  "Pay in installments": "分期付款",
+  "Payment schedule": "付款计划",
+  "Purchase month": "购买当月",
+  "Purchase total": "购买总额",
+  "Shorter months use the last day of the month.": "如果当月没有这一天，则使用当月最后一天。",
+  "The first installment falls on the purchase date.": "首期付款日为购买当天。"
+}

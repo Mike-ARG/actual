@@ -1,0 +1,18 @@
+{
+  "Could not create installments. Check the transaction and try again.": "No s’han pogut crear les quotes. Revisa la transacció i torna-ho a provar.",
+  "Create installments": "Crea les quotes",
+  "Day of month": "Dia del mes",
+  "Enter a day from 1 to 31.": "Introdueix un dia de l’1 al 31.",
+  "Enter a whole number between 2 and {{maxCount}}.": "Introdueix un nombre enter entre 2 i {{maxCount}}.",
+  "First installment": "Primera quota",
+  "Installments": "Quotes",
+  "Installments created": "S’han creat les quotes",
+  "Interest-free": "Sense interessos",
+  "Number of installments": "Nombre de quotes",
+  "Pay in installments": "Paga a terminis",
+  "Payment schedule": "Calendari de pagaments",
+  "Purchase month": "Mes de la compra",
+  "Purchase total": "Total de la compra",
+  "Shorter months use the last day of the month.": "Si el mes no té aquest dia, es fa servir l’últim dia del mes.",
+  "The first installment falls on the purchase date.": "La primera quota es cobra el dia de la compra."
+}

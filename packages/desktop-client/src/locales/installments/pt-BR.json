@@ -1,0 +1,18 @@
+{
+  "Could not create installments. Check the transaction and try again.": "Não foi possível criar as parcelas. Confira a transação e tente novamente.",
+  "Create installments": "Criar parcelas",
+  "Day of month": "Dia do mês",
+  "Enter a day from 1 to 31.": "Digite um dia de 1 a 31.",
+  "Enter a whole number between 2 and {{maxCount}}.": "Digite um número inteiro entre 2 e {{maxCount}}.",
+  "First installment": "Primeira parcela",
+  "Installments": "Parcelas",
+  "Installments created": "Parcelas criadas",
+  "Interest-free": "Sem juros",
+  "Number of installments": "Número de parcelas",
+  "Pay in installments": "Pagar em parcelas",
+  "Payment schedule": "Cronograma de pagamentos",
+  "Purchase month": "Mês da compra",
+  "Purchase total": "Total da compra",
+  "Shorter months use the last day of the month.": "Se o mês não tiver esse dia, será usado o último dia do mês.",
+  "The first installment falls on the purchase date.": "A primeira parcela vence no dia da compra."
+}

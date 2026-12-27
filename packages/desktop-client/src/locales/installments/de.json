@@ -1,0 +1,18 @@
+{
+  "Could not create installments. Check the transaction and try again.": "Die Raten konnten nicht erstellt werden. Prüfe die Transaktion und versuche es erneut.",
+  "Create installments": "Raten erstellen",
+  "Day of month": "Tag im Monat",
+  "Enter a day from 1 to 31.": "Gib einen Tag von 1 bis 31 ein.",
+  "Enter a whole number between 2 and {{maxCount}}.": "Gib eine ganze Zahl zwischen 2 und {{maxCount}} ein.",
+  "First installment": "Erste Rate",
+  "Installments": "Raten",
+  "Installments created": "Raten erstellt",
+  "Interest-free": "Zinsfrei",
+  "Number of installments": "Anzahl der Raten",
+  "Pay in installments": "In Raten zahlen",
+  "Payment schedule": "Ratenplan",
+  "Purchase month": "Kaufmonat",
+  "Purchase total": "Kaufbetrag",
+  "Shorter months use the last day of the month.": "In kürzeren Monaten gilt der letzte Tag des Monats.",
+  "The first installment falls on the purchase date.": "Die erste Rate ist am Kauftag fällig."
+}
